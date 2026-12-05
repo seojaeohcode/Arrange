@@ -1,0 +1,33 @@
+{
+  "prompt_slots": {
+    "원본 제목": "자세히 들여다보면: else 절은 if 문이 아니라 for 루프에 속합니다.) One way to think of the else clause is to imagine it paired with the if inside the loop. In a for loop, the else clause is executed after the loop finishes its final iteration, that is, if no break occurred. (It is possible to define your own object types and methods, using classes, see 클래스) The method append() shown in the example is defined for list objects; it adds a new element at the end of the list. Return annotations are defined by a literal ->, followed by an expression, between the parameter list and the colon denoting the end of the def statement. In either kind of loop, the else clause is not executed if the loop was terminated by a break. If the condition is never true, the else clause outside the loop will execute. The if is inside the loop, encountered a number of times. If the loop finishes without executing the break, the else clause executes.",
+    "요약": "4. 기타 제어 흐름 도구"
+  },
+  "chrome_bookmark": {
+    "folders": [
+      "논문 자료",
+      "파이썬"
+    ],
+    "title": "4. 기타 제어 흐름 도구",
+    "url": "https://docs.python.org/ko/3/tutorial/controlflow.html",
+    "id": "7"
+  },
+  "current_tab_cluster_request": {
+    "items": [
+      {
+        "id": 0,
+        "title": "4. 기타 제어 흐름 도구",
+        "summary": "자세히 들여다보면: else 절은 if 문이 아니라 for 루프에 속합니다.) One way to think of the else clause is to imagine it paired with the if inside the loop. In a for loop, the else clause is executed after the loop finishes its final iteration, that is, if no break occurred. (It is possible to define your own object types and methods, using classes, see 클래스) The method append() shown in the example is defined for list objects; it adds a new element at the end of the list. Return annotations are defined by a literal ->, followed by an expression, between the parameter list and the colon denoting the end of the def statement. In either kind of loop, the else clause is not executed if the loop was terminated by a break. If the condition is never true, the else clause outside the loop will execute. The if is inside the loop, encountered a number of times. If the loop finishes without executing the break, the else clause executes."
+      }
+    ]
+  },
+  "cluster_request": {
+    "items": [
+      {
+        "id": 0,
+        "title": "4. 기타 제어 흐름 도구",
+        "summary": "내용 없음"
+      }
+    ]
+  }
+}

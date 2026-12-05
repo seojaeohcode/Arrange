@@ -1,0 +1,83 @@
+{
+  "reference_basis": "이번 평가용 사후 분류. 원 논문의 기준 분할 및 이용자별 폴더 정답은 미공개.",
+  "input_files_sha256": {
+    "cluster-input.json": "0f2e4600b69edec37992f076f8d9c79b7b245b60e89c4d710b971eaae786500b",
+    "topic-reference-review.json": "fecac92b7c28f0e8397a4599a5d63595ad0b37a1fd93b240aecd7f2d52a244c8",
+    "projection-control.json": "91abc63fec3ed1037a44de8085cd10ae4d28ea422f5681010076ed452bd84c40",
+    "native-results.json": "f6a616937a710708965bc2ecba6656dd3e5a7e1d57896a3ae6be21350cb388c6"
+  },
+  "scikit_learn_for_scoring": "1.4.2",
+  "prediction_environment": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.4.2",
+    "umap-learn": "0.5.7",
+    "hdbscan": "0.8.40",
+    "numba": "0.68.1"
+  },
+  "prediction_settings": {
+    "pca_components": 10,
+    "random_state": 42,
+    "umap_neighbors": 15,
+    "umap_min_dist": 0,
+    "umap_metric": "cosine",
+    "umap_init": "random",
+    "min_cluster_size": 3,
+    "min_samples": 1,
+    "hdbscan_metric": "euclidean"
+  },
+  "nmi_average_method": "arithmetic",
+  "alternate_document_ids": [
+    10
+  ],
+  "results": {
+    "reference_topic": {
+      "topic_counts": {
+        "서울 여행": 5,
+        "소프트웨어 개발": 5,
+        "쇼핑": 5,
+        "알고리즘·코딩테스트": 5,
+        "영화": 5,
+        "제품·UX 디자인": 5
+      },
+      "by_dimension": {
+        "2": {
+          "n_documents": 30,
+          "predicted_clusters": 4,
+          "ari": 0.0649596965386439,
+          "nmi_arithmetic": 0.30582263379954466
+        },
+        "20": {
+          "n_documents": 30,
+          "predicted_clusters": 5,
+          "ari": 0.1334363730036064,
+          "nmi_arithmetic": 0.37341747438954176
+        }
+      }
+    },
+    "alternate_topic": {
+      "topic_counts": {
+        "서울 여행": 5,
+        "소프트웨어 개발": 5,
+        "쇼핑": 6,
+        "알고리즘·코딩테스트": 5,
+        "영화": 5,
+        "제품·UX 디자인": 4
+      },
+      "by_dimension": {
+        "2": {
+          "n_documents": 30,
+          "predicted_clusters": 4,
+          "ari": 0.03362271345066095,
+          "nmi_arithmetic": 0.26070867865239367
+        },
+        "20": {
+          "n_documents": 30,
+          "predicted_clusters": 5,
+          "ari": 0.12941961307538358,
+          "nmi_arithmetic": 0.37006432922563376
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "label": "미분류",
+    "header": [
+      47,
+      112,
+      360,
+      163
+    ],
+    "rows": [
+      [
+        56,
+        179,
+        355,
+        232
+      ],
+      [
+        56,
+        236,
+        355,
+        289
+      ],
+      [
+        56,
+        293,
+        355,
+        346
+      ],
+      [
+        56,
+        350,
+        355,
+        403
+      ],
+      [
+        56,
+        407,
+        355,
+        460
+      ],
+      [
+        56,
+        464,
+        355,
+        517
+      ],
+      [
+        56,
+        521,
+        355,
+        574
+      ],
+      [
+        56,
+        578,
+        355,
+        631
+      ],
+      [
+        56,
+        635,
+        355,
+        688
+      ],
+      [
+        56,
+        692,
+        355,
+        745
+      ]
+    ],
+    "cards": [
+      [
+        "Git 설치와 기초 이해하기",
+        "https://git-scm.com/book/ko/v2/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Git-%EC%84%A4%EC%B9%98",
+        32
+      ],
+      [
+        "예외 처리와 에러 관리 방법",
+        "https://docs.python.org/ko/3/tutorial/errors.html",
+        80
+      ],
+      [
+        "GitHub 끌어오기 요청과 병합 과정 설명",
+        "https://docs.github.com/ko/get-started/using-github/hello-world",
+        96
+      ],
+      [
+        "Git 파일 상태 관리 방법",
+        "https://git-scm.com/book/ko/v2/Git%EC%9D%98-%EA%B8%B0%EC%B4%88-%EC%88%98%EC%A0%95%ED%95%98%EA%B3%A0-%EC%A0%80%EC%9E%A5%EC%86%8C%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0",
+        32
+      ],
+      [
+        "리스트 컴프리헨션 활용 방법",
+        "https://docs.python.org/ko/3/tutorial/datastructures.html",
+        80
+      ],
+      [
+        "새 리포지토리 만들기 방법",
+        "https://docs.github.com/ko/repositories/creating-and-managing-repositories/creating-a-new-repository",
+        96
+      ],
+      [
+        "Git 명령어로 되돌리기 방법 설명",
+        "https://git-scm.com/book/ko/v2/Git%EC%9D%98-%EA%B8%B0%EC%B4%88-%EB%90%98%EB%8F%8C%EB%A6%AC%EA%B8%B0",
+        32
+      ],
+      [
+        "모듈 임포트 방법과 사용법",
+        "https://docs.python.org/ko/3/tutorial/modules.html",
+        80
+      ],
+      [
+        "끌어오기 요청 만들기 방법 안내",
+        "https://docs.github.com/ko/pull-requests/how-tos/create-pull-requests/creating-a-pull-request",
+        96
+      ],
+      [
+        "Git 히스토리 조회 명령어와 옵션",
+        "https://git-scm.com/book/ko/v2/Git%EC%9D%98-%EA%B8%B0%EC%B4%88-%EC%BB%A4%EB%B0%8B-%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0",
+        32
+      ]
+    ]
+  }
+]

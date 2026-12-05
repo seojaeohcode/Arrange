@@ -1,0 +1,26 @@
+{
+  "url": "https://docs.python.org/ko/3/tutorial/controlflow.html",
+  "originalTitle": "4. 기타 제어 흐름 도구",
+  "articleSha256": "312e3ccd001980f177106ddeb3fefbb20dd76947038ed3850566f1e48b0e1708",
+  "summary": "자세히 들여다보면: else 절은 if 문이 아니라 for 루프에 속합니다.) One way to think of the else clause is to imagine it paired with the if inside the loop. In a for loop, the else clause is executed after the loop finishes its final iteration, that is, if no break occurred. (It is possible to define your own object types and methods, using classes, see 클래스) The method append() shown in the example is defined for list objects; it adds a new element at the end of the list. Return annotations are defined by a literal ->, followed by an expression, between the parameter list and the colon denoting the end of the def statement. In either kind of loop, the else clause is not executed if the loop was terminated by a break. If the condition is never true, the else clause outside the loop will execute. The if is inside the loop, encountered a number of times. If the loop finishes without executing the break, the else clause executes.",
+  "sentenceCount": 294,
+  "selectedCount": 8,
+  "summaryLength": 915,
+  "pair": {
+    "positions": [
+      52,
+      65
+    ],
+    "sharedWords": [
+      "clause",
+      "else",
+      "for",
+      "if",
+      "is",
+      "loop",
+      "the"
+    ],
+    "cosine": 0.48089047182263056
+  },
+  "lengthWithNext": 1005
+}

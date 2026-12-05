@@ -1,0 +1,309 @@
+{
+  "description": "공개 예시 북마크 30건에 이번 평가를 위해 사후 부여한 문서당 대표 주제",
+  "source": {
+    "url": "https://github.com/seojaeohcode/Arrange/blob/9c9a77783117e3039f8650f46c77fae32b51e908/README.md#L61",
+    "input_file": "cluster-input.json",
+    "input_sha256": "0f2e4600b69edec37992f076f8d9c79b7b245b60e89c4d710b971eaae786500b",
+    "published_fields": [
+      "id",
+      "title",
+      "summary"
+    ],
+    "original_reference_labels_available": false
+  },
+  "procedure": [
+    "1차 판독에서 ID를 숨기고 제목·요약만 표시했다. 입력 순서 대신 SHA-256(고정 문자열 ‘공개북마크 주제 독립판독’과 요약을 연결한 UTF-8)의 오름차순으로 읽고 제목별 1차 주제와 이유를 적었다. 이후 ID를 다시 연결했다.",
+    "각 문서가 설명하는 대상과 활동을 기준으로 한 가지 대표 주제를 선택했다. ID 번호, 군집 번호 또는 지표를 분류 규칙으로 사용하지 않았다. 검토자는 앞선 작업에서 이 예시 일부를 접한 적이 있으며, 서로 독립적인 복수의 사람에게서 얻은 분류는 아니다.",
+    "ID 10은 첫 판독에서 쇼핑에 두었다. 최종 판독에서는 특정 상품의 구매·추천과 쇼핑 서비스의 이용 경험을 구분하는 기준으로 제품·UX 디자인에 두고, 쇼핑에 두는 해석도 대안으로 기록했다. 나머지 29건은 두 기준에서 동일하다.",
+    "여섯 주제 가운데 가장 직접적인 하나를 선택한 기록이며, 이용자 개인의 폴더 선호나 당시 공동연구의 기준 주제를 복원한 자료는 아니다."
+  ],
+  "topics": {
+    "소프트웨어 개발": "개발 도구, 코드 구조 또는 엔지니어의 실무·조직 경험. 알고리즘 문제풀이가 주된 목적이면 별도 주제로 둔다.",
+    "제품·UX 디자인": "제품 설계, 사용성, UX 글쓰기·포트폴리오, 또는 개별 상품보다 디지털 서비스의 사용 경험을 다룬다.",
+    "서울 여행": "서울의 일정·명소·숙박·음식에 관한 가이드 또는 여행기.",
+    "쇼핑": "소비재 추천, 구매·할인·착용·사용 후기 등 쇼핑 자체를 다룬다.",
+    "알고리즘·코딩테스트": "문제풀이 연습·시험 해설 또는 탐색·동적 계획법 등 풀이 기법을 다룬다.",
+    "영화": "특정 영화의 줄거리·등장인물·작품 의미를 소개하거나 해석한다."
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "보안 캠페인 출시",
+      "summary": "GitHub의 보안 캠페인 기능으로 개발자-보안 전문가 협업 강화 및 AI 기반 보안 부채 해결 지원",
+      "first_read_topic": "소프트웨어 개발",
+      "reference_topic": "소프트웨어 개발",
+      "alternate_topic": "소프트웨어 개발",
+      "reason": "개발자와 보안 전문가의 협업을 돕는 GitHub 기능이 대상이다."
+    },
+    {
+      "id": 2,
+      "title": "AB180 성장기",
+      "summary": "AB180 인턴십 → 정규직 성장 경험과 엔지니어링 문화 공유",
+      "first_read_topic": "소프트웨어 개발",
+      "reference_topic": "소프트웨어 개발",
+      "alternate_topic": "소프트웨어 개발",
+      "reason": "인턴십과 정규직을 거친 엔지니어의 성장 및 개발 조직 문화를 공유한다.",
+      "other_plausible_reading": "직업·조직문화(여섯 주제 밖)",
+      "overlap_note": "기술 방법보다 경력 경험이 중심이다."
+    },
+    {
+      "id": 3,
+      "title": "바이브코딩 한계",
+      "summary": "바이브코딩과 객체지향 프로그래밍 간 충돌 및 한계 설명",
+      "first_read_topic": "소프트웨어 개발",
+      "reference_topic": "소프트웨어 개발",
+      "alternate_topic": "소프트웨어 개발",
+      "reason": "바이브코딩과 객체지향 프로그래밍의 충돌을 논한다."
+    },
+    {
+      "id": 4,
+      "title": "DDD 헥사고날 사례",
+      "summary": "지그재그 서비스에 적용한 DDD 헥사고날 아키텍처 소개",
+      "first_read_topic": "소프트웨어 개발",
+      "reference_topic": "소프트웨어 개발",
+      "alternate_topic": "소프트웨어 개발",
+      "reason": "서비스의 도메인 주도 설계와 헥사고날 아키텍처 적용을 설명한다."
+    },
+    {
+      "id": 5,
+      "title": "터미널 함수 25",
+      "summary": "리눅스/윈도우 유용 터미널 명령어 25선 정리",
+      "first_read_topic": "소프트웨어 개발",
+      "reference_topic": "소프트웨어 개발",
+      "alternate_topic": "소프트웨어 개발",
+      "reason": "운영체제별 터미널 명령어를 안내한다."
+    },
+    {
+      "id": 6,
+      "title": "UX 포트폴리오 작성",
+      "summary": "디자인 철학과 데이터 기반 UX 포트폴리오 작성법",
+      "first_read_topic": "제품·UX 디자인",
+      "reference_topic": "제품·UX 디자인",
+      "alternate_topic": "제품·UX 디자인",
+      "reason": "디자인 철학과 UX 포트폴리오 구성 방법이 주제다."
+    },
+    {
+      "id": 7,
+      "title": "하나에 집중하기",
+      "summary": "UX 라이팅에서 하나의 메시지에 집중하는 전략",
+      "first_read_topic": "제품·UX 디자인",
+      "reference_topic": "제품·UX 디자인",
+      "alternate_topic": "제품·UX 디자인",
+      "reason": "단일 메시지에 초점을 둔 UX 라이팅 전략을 소개한다."
+    },
+    {
+      "id": 8,
+      "title": "심미성 vs 사용성",
+      "summary": "심미성과 사용성 균형 사례 소개",
+      "first_read_topic": "제품·UX 디자인",
+      "reference_topic": "제품·UX 디자인",
+      "alternate_topic": "제품·UX 디자인",
+      "reason": "심미성과 사용성의 균형이라는 제품 디자인 문제를 다룬다."
+    },
+    {
+      "id": 9,
+      "title": "B2B 디자인 인사이트",
+      "summary": "B2B SaaS 제품 디자인 경험과 인사이트 공유",
+      "first_read_topic": "제품·UX 디자인",
+      "reference_topic": "제품·UX 디자인",
+      "alternate_topic": "제품·UX 디자인",
+      "reason": "B2B SaaS 제품의 디자인 경험을 공유한다."
+    },
+    {
+      "id": 10,
+      "title": "Ai 감성 쇼핑",
+      "summary": "11번가 Ai Feed 기반 감성적 쇼핑 경험 소개",
+      "first_read_topic": "쇼핑",
+      "reference_topic": "제품·UX 디자인",
+      "alternate_topic": "쇼핑",
+      "reason": "구매하거나 추천하는 특정 상품이 없으며, 11번가 Ai Feed가 제공하는 쇼핑 서비스의 이용 경험을 소개한다. 서비스 경험을 주제로 보아 제품·UX 디자인에 배정했다.",
+      "other_plausible_reading": "제품·UX 디자인",
+      "overlap_note": "구매 상품보다 추천 피드를 통한 서비스 경험을 소개한다는 해석도 가능하다.",
+      "first_read_reason": "제목과 요약의 중심 대상이 11번가의 쇼핑 경험이다. 화면 설계 원칙이나 개발 방법은 명시하지 않는다."
+    },
+    {
+      "id": 11,
+      "title": "서울 테마별 여행 코스",
+      "summary": "서울의 다양한 테마별 명소 추천",
+      "first_read_topic": "서울 여행",
+      "reference_topic": "서울 여행",
+      "alternate_topic": "서울 여행",
+      "reason": "서울의 테마별 명소를 추천한다."
+    },
+    {
+      "id": 12,
+      "title": "서울 2박3일 여행 코스",
+      "summary": "전통과 현대를 아우르는 2박 3일 코스+맛집/숙소 정보",
+      "first_read_topic": "서울 여행",
+      "reference_topic": "서울 여행",
+      "alternate_topic": "서울 여행",
+      "reason": "서울 여행 일정과 맛집·숙소 정보를 제공한다."
+    },
+    {
+      "id": 13,
+      "title": "신라스테이 서울 2박3일",
+      "summary": "신라스테이 숙소 중심 2박3일 서울 여행기",
+      "first_read_topic": "서울 여행",
+      "reference_topic": "서울 여행",
+      "alternate_topic": "서울 여행",
+      "reason": "숙박시설을 중심으로 한 서울 여행기다."
+    },
+    {
+      "id": 14,
+      "title": "서울 필수 여행 10선",
+      "summary": "서울 전통과 현대 필수 명소 10곳 추천",
+      "first_read_topic": "서울 여행",
+      "reference_topic": "서울 여행",
+      "alternate_topic": "서울 여행",
+      "reason": "서울 관광 명소 열 곳을 추천한다."
+    },
+    {
+      "id": 15,
+      "title": "서울 여행 올인원 가이드",
+      "summary": "서울 관광명소, 음식, 숙박, 교통 완벽 가이드",
+      "first_read_topic": "서울 여행",
+      "reference_topic": "서울 여행",
+      "alternate_topic": "서울 여행",
+      "reason": "서울 관광·음식·숙박·교통을 안내한다."
+    },
+    {
+      "id": 16,
+      "title": "COS 미니백&H&M 세일",
+      "summary": "COS 미니백 착용 후기 및 H&M 세일 구매기",
+      "first_read_topic": "쇼핑",
+      "reference_topic": "쇼핑",
+      "alternate_topic": "쇼핑",
+      "reason": "미니백 착용 후기와 할인 구매 경험을 소개한다."
+    },
+    {
+      "id": 17,
+      "title": "엘리 쇼핑리뷰 모음",
+      "summary": "생활용품/가전제품 쇼핑 리뷰 모음",
+      "first_read_topic": "쇼핑",
+      "reference_topic": "쇼핑",
+      "alternate_topic": "쇼핑",
+      "reason": "생활용품 및 가전의 쇼핑 리뷰 모음이다."
+    },
+    {
+      "id": 18,
+      "title": "만다리나덕 백팩 리뷰",
+      "summary": "만다리나덕 여성 백팩 할인 구매 후기",
+      "first_read_topic": "쇼핑",
+      "reference_topic": "쇼핑",
+      "alternate_topic": "쇼핑",
+      "reason": "백팩을 할인 구매한 경험을 평가한다."
+    },
+    {
+      "id": 19,
+      "title": "쌤소나이트 에텔 백팩 리뷰",
+      "summary": "쌤소나이트 에텔 백팩 특징 및 추천",
+      "first_read_topic": "쇼핑",
+      "reference_topic": "쇼핑",
+      "alternate_topic": "쇼핑",
+      "reason": "특정 모델의 백팩 특징을 소개하고 구매를 추천한다."
+    },
+    {
+      "id": 20,
+      "title": "20대30대 여성 데일리백",
+      "summary": "20~30대 여성용 데일리 백 추천",
+      "first_read_topic": "쇼핑",
+      "reference_topic": "쇼핑",
+      "alternate_topic": "쇼핑",
+      "reason": "특정 소비층에 데일리백을 추천한다."
+    },
+    {
+      "id": 21,
+      "title": "DFS vs BFS 선택 기준 정리",
+      "summary": "그래프 탐색 시 DFS/BFS 선택 기준 설명",
+      "first_read_topic": "알고리즘·코딩테스트",
+      "reference_topic": "알고리즘·코딩테스트",
+      "alternate_topic": "알고리즘·코딩테스트",
+      "reason": "그래프 탐색 알고리즘 두 가지의 선택 기준을 설명한다."
+    },
+    {
+      "id": 22,
+      "title": "DP 문제 총정리 및 구현 예시",
+      "summary": "DP 개념 및 다양한 구현 예시 소개",
+      "first_read_topic": "알고리즘·코딩테스트",
+      "reference_topic": "알고리즘·코딩테스트",
+      "alternate_topic": "알고리즘·코딩테스트",
+      "reason": "동적 계획법 문제 및 알고리즘 구현을 연습한다.",
+      "other_plausible_reading": "소프트웨어 개발",
+      "overlap_note": "구현 예시를 다루지만 문제 유형과 기법을 우선했다."
+    },
+    {
+      "id": 23,
+      "title": "백트래킹 연습 문제 모음",
+      "summary": "백트래킹 개념과 실전 연습 문제 모음",
+      "first_read_topic": "알고리즘·코딩테스트",
+      "reference_topic": "알고리즘·코딩테스트",
+      "alternate_topic": "알고리즘·코딩테스트",
+      "reason": "백트래킹 개념과 연습 문제를 모았다고 명시한다."
+    },
+    {
+      "id": 24,
+      "title": "2024 카카오 인턴십 코딩테스트 해설",
+      "summary": "2024 카카오 인턴십 코딩테스트 문제 해설",
+      "first_read_topic": "알고리즘·코딩테스트",
+      "reference_topic": "알고리즘·코딩테스트",
+      "alternate_topic": "알고리즘·코딩테스트",
+      "reason": "채용 일반이 아니라 코딩테스트 문제를 해설한다."
+    },
+    {
+      "id": 25,
+      "title": "알고리즘 스터디 저장소",
+      "summary": "GitHub 기반 알고리즘 문제풀이 저장소",
+      "first_read_topic": "알고리즘·코딩테스트",
+      "reference_topic": "알고리즘·코딩테스트",
+      "alternate_topic": "알고리즘·코딩테스트",
+      "reason": "GitHub는 호스팅 도구이고 주된 활동은 알고리즘 문제 풀이다.",
+      "other_plausible_reading": "소프트웨어 개발",
+      "overlap_note": "저장소 사용보다 문제풀이 목적을 우선했다."
+    },
+    {
+      "id": 26,
+      "title": "위플래쉬: 천재는 행복한가",
+      "summary": "위플래쉬를 통해 천재성과 행복의 관계를 고찰",
+      "first_read_topic": "영화",
+      "reference_topic": "영화",
+      "alternate_topic": "영화",
+      "reason": "영화 위플래쉬의 천재성과 행복을 논한다."
+    },
+    {
+      "id": 27,
+      "title": "혹성탈출: 새로운 시대 리뷰",
+      "summary": "리부트 시리즈 4편, 유인원 노아 성장기",
+      "first_read_topic": "영화",
+      "reference_topic": "영화",
+      "alternate_topic": "영화",
+      "reason": "영화 시리즈의 네 번째 작품과 인물의 성장을 다룬다."
+    },
+    {
+      "id": 28,
+      "title": "어바웃 타임: 시간의 소중함",
+      "summary": "시간여행 소재로 일상의 소중함을 강조",
+      "first_read_topic": "영화",
+      "reference_topic": "영화",
+      "alternate_topic": "영화",
+      "reason": "영화 어바웃 타임의 시간여행 소재와 주제 의식을 설명한다."
+    },
+    {
+      "id": 29,
+      "title": "포레스트 검프: 순수함의 힘",
+      "summary": "포레스트의 순수함을 통한 인생 가치 전달",
+      "first_read_topic": "영화",
+      "reference_topic": "영화",
+      "alternate_topic": "영화",
+      "reason": "영화의 등장인물을 통해 삶의 가치를 해석한다."
+    },
+    {
+      "id": 30,
+      "title": "기생충: 계급사회의 민낯",
+      "summary": "현대 계급사회를 다룬 영화 기생충 리뷰",
+      "first_read_topic": "영화",
+      "reference_topic": "영화",
+      "alternate_topic": "영화",
+      "reason": "영화 기생충을 계급사회라는 주제로 평한다."
+    }
+  ]
+}

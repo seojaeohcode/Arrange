@@ -1,0 +1,5 @@
+experiment,input,model,rouge_1,rouge_2,rouge_l
+1,원문 입력,기본 KoGPT,0.0680,0.0131,0.0666
+2,원문 입력,미세조정 KoGPT,0.1004,0.0146,0.0999
+3,KoBART 요약 입력,기본 KoGPT,0.0454,0.0055,0.0454
+4,KoBART 요약 입력,미세조정 KoGPT,0.1251,0.0200,0.1236

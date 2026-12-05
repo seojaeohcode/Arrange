@@ -1,0 +1,2 @@
+web10/articles/*.txt -text whitespace=-blank-at-eol,-blank-at-eof
+tutorial/article.txt -text whitespace=-blank-at-eol,-blank-at-eof
